@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/bug_pill_bug.gd" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Pill Bug"
+max_health = 45
+movement_speed = 48.0
+attack_damage = 10
+attack_interval = 2.4
+windup_duration = 0.60
+attack_range = 300.0
+body_color = Color(0.42, 0.46, 0.55, 1)
+behavior = ExtResource("2")

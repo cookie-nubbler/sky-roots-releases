@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Woodlouse"
+attack_style = 0
+max_health = 55
+movement_speed = 52.0
+attack_damage = 12
+attack_interval = 1.8
+windup_duration = 0.55
+attack_range = 72.0
+dash_distance = 40.0
+projectile_speed = 220.0
+slow_multiplier = 0.55
+slow_duration = 1.5
+body_color = Color(0.55, 0.34, 0.2, 1)

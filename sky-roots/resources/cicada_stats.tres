@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/bug_cicada.gd" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Cicada"
+max_health = 40
+movement_speed = 44.0
+attack_damage = 9
+attack_interval = 3.2
+windup_duration = 0.70
+attack_range = 210.0
+projectile_speed = 230.0
+body_color = Color(0.36, 0.58, 0.5, 1)
+behavior = ExtResource("2")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/boss_centipede.gd" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "The Centipede"
+max_health = 340
+movement_speed = 120.0
+attack_damage = 14
+attack_interval = 2.6
+windup_duration = 0.65
+attack_range = 240.0
+body_color = Color(0.64, 0.29, 0.16, 1)
+behavior = ExtResource("2")

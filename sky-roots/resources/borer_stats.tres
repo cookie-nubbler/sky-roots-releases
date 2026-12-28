@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/prototype_boss.gd" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "The Borer"
+max_health = 700
+movement_speed = 60.0
+attack_damage = 18
+attack_interval = 2.6
+windup_duration = 0.85
+attack_range = 90.0
+body_color = Color(0.45, 0.2, 0.18, 1)
+behavior = ExtResource("2")

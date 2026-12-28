@@ -1,0 +1,181 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/root_system_prototype.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/lobby_prototype.gd" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="start_normal"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.310, 0.478, 0.227, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 5
+border_color = Color(0.137, 0.220, 0.106, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 11
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 11
+
+[sub_resource type="StyleBoxFlat" id="start_hover"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.400, 0.600, 0.290, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 5
+border_color = Color(0.710, 0.827, 0.361, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 11
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 11
+
+[sub_resource type="StyleBoxFlat" id="start_pressed"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.231, 0.361, 0.169, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 5
+border_color = Color(0.137, 0.220, 0.106, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 11
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 11
+
+[sub_resource type="StyleBoxFlat" id="settings_panel"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.102, 0.145, 0.141, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(0.290, 0.227, 0.169, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 11
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 11
+
+[sub_resource type="StyleBoxFlat" id="option_normal"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.200, 0.157, 0.118, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 3
+border_color = Color(0.420, 0.322, 0.224, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 8
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="option_hover"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.275, 0.216, 0.165, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 3
+border_color = Color(0.851, 0.682, 0.455, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 8
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 8
+
+[node name="LobbyPrototype" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2")
+
+[node name="LobbyView" type="SubViewportContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+
+[node name="LobbyViewport" type="SubViewport" parent="LobbyView"]
+size = Vector2i(1280, 720)
+render_target_update_mode = 3
+
+[node name="RootSystemPrototype" parent="LobbyView/LobbyViewport" instance=ExtResource("1")]
+lobby_mode = true
+
+[node name="StartRunButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -334.0
+offset_top = -138.0
+offset_right = -26.0
+offset_bottom = -44.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.96, 0.98, 0.86, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("start_normal")
+theme_override_styles/hover = SubResource("start_hover")
+theme_override_styles/pressed = SubResource("start_pressed")
+theme_override_styles/focus = SubResource("start_hover")
+text = "Start a run"
+
+[node name="AttackSettingsPanel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -334.0
+offset_top = -240.0
+offset_right = -26.0
+offset_bottom = -160.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("settings_panel")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="AttackSettingsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="AttackAimLabel" type="Label" parent="AttackSettingsPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91, 0.81, 0.51, 1)
+theme_override_font_sizes/font_size = 14
+text = "Movement and aiming"
+
+[node name="AttackAimOption" type="OptionButton" parent="AttackSettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("option_normal")
+theme_override_styles/hover = SubResource("option_hover")
+theme_override_styles/pressed = SubResource("option_hover")
+tooltip_text = "Mouse aims at the pointer. Last Moved attacks in your last movement direction. Tank Controls use A/D to turn and W/S to move forward or back."

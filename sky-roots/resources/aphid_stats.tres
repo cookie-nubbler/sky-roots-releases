@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/bug_aphid.gd" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Aphid"
+max_health = 22
+movement_speed = 78.0
+attack_damage = 1
+attack_interval = 3.0
+windup_duration = 0.60
+attack_range = 320.0
+body_color = Color(0.68, 0.84, 0.45, 1)
+behavior = ExtResource("2")

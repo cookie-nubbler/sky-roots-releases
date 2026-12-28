@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Rot Slug"
+attack_style = 2
+max_health = 55
+movement_speed = 24.0
+attack_damage = 12
+attack_interval = 3.2
+windup_duration = 0.7
+attack_range = 280.0
+body_color = Color(0.52, 0.38, 0.62, 1)

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Caterpillar"
+attack_style = 1
+max_health = 28
+movement_speed = 34.0
+attack_damage = 10
+attack_interval = 2.2
+windup_duration = 0.65
+attack_range = 600.0
+dash_distance = 0.0
+projectile_speed = 320.0
+prediction_strength = 1.0
+slow_multiplier = 0.55
+slow_duration = 1.5
+body_color = Color(0.4, 0.62, 0.31, 1)
